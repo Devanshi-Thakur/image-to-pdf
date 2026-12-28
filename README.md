@@ -7,10 +7,6 @@ Convert multiple JPG, JPEG and PNG images into a single PDF document.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Open_PDF_Studio-007AFF?style=for-the-badge)](https://pdf-studio-dev.streamlit.app)
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![Pillow](https://img.shields.io/badge/Pillow-Image_Processing-grey)
-
 ## Interface
 
 ![PDF Studio](screenshots/homepage.png)
